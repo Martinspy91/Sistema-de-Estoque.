@@ -1,0 +1,2 @@
+002|Mouse|Periféricos|1|20.0|40.0|5|Produto de teste
+003|Monitor|Eletrônicos|5|400.0|600.0|5|Produto de teste

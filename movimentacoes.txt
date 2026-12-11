@@ -1,0 +1,9 @@
+TESTE001|Produto Teste|Entrada|5|26/11/2026|13:40|Fornecedor Teste
+ALERTA01|Produto Alerta|Entrada|5|26/11/2026|14:00|Teste
+001|Teclado|Entrada|10|26/11/2026|14:30|Tech Distribuidora
+002|Mouse|Entrada|2|26/11/2026|14:48|Tech Distribuidora
+003|Monitor|Entrada|5|26/11/2026|14:30|Tech Distribuidora
+001|Teclado|Entrada|5|26/11/2026|15:30|Fornecedor Teste
+001|Teclado|Saída|5|2026-11-26|16:19|Saída de estoque
+001|Teclado|Saída|5|2026-11-26|16:21|Saída de estoque
+002|Mouse|Saída|1|2026-11-26|16:24|Saída de estoque
